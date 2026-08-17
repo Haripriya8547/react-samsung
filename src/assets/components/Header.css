@@ -1,0 +1,26 @@
+.navbar .nav-link {
+    color: #000107;
+
+}
+
+.navbar .nav-link span {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 0px;
+
+}
+
+.navbar .nav-link span::after {
+    content: '';
+    position: absolute;
+    width: 0px;
+    height: 2px;
+    background-color: #083e8f;
+    bottom: -15px;
+    left: 0px;
+    transition: all ease-in-out 0.4s;
+}
+
+.navbar .nav-link:hover span::after {
+    width: 100%;
+}

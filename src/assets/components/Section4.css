@@ -1,0 +1,52 @@
+.card-5 {
+    background: #fff;
+    text-align: center;
+    padding: 25px;
+    border-radius: 4px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: .3s;
+}
+
+.card-5:hover {
+    transform: translateY(-50px);
+}
+
+.card-5 h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.card-5 img {
+    width: 100%;
+    max-width: 250px;
+    height: 260px;
+    object-fit: contain;
+    margin: auto;
+    display: block;
+    cursor: pointer;
+}
+
+.card-5 button {
+    width: 95px;
+    height: 45px;
+    margin: 25px auto 0;
+    border: none;
+    border-radius: 30px;
+    background: #000;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 1.3s;
+
+
+}
+
+.card-5 button:hover {
+    background: #333;
+
+}

@@ -1,0 +1,46 @@
+
+.card-6 {
+    position: relative;
+    overflow: hidden;
+}
+
+.card-6 img {
+    width: 100%;
+    height: 700px;
+    object-fit: cover;
+}
+
+.card6-content {
+    position: absolute;
+    top: 50%;
+    right: 80%;
+    margin: 70px;
+    font-size: medium;
+    padding-right: 50px;
+    transform: translate(+50%);
+}
+
+.card-6 a {
+    color: #000;
+    transform: scale(1.2);
+}
+
+.card-6 a:hover {
+    color: #000;
+    transform: scale(1.2);
+}
+
+.card-6 button {
+    padding: 12px 30px;
+    border: 1px solid #000;
+    background: transparent;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+.card-6 button:hover {
+    background: #000;
+    color: #fff;
+}
